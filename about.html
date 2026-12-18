@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Tissue Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>TISSUE ENGINEERING</h1>
+    <p>Explore the science of human tissues</p>
+</header>
+
+<nav>
+    <button id="menuButton" aria-expanded="false"
+        aria-controls="navLinks">MENU</button>
+
+    <div id="navLinks">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+    </div>
+</nav>
+
+<main>
+    <section>
+        <h2>ABOUT TISSUES</h2>
+
+        <p>
+            Tissues are groups of similar cells that work together
+            to perform particular functions in the body.
+        </p>
+
+        <h3>1. Epithelial Tissue</h3>
+        <p>
+            Epithelial tissue covers the body surface and lines
+            internal organs and cavities. It helps in protection,
+            absorption and secretion.
+        </p>
+
+        <h3>2. Connective Tissue</h3>
+        <p>
+            Connective tissue supports, connects and protects
+            different parts of the body. Examples include bone,
+            blood, cartilage and fat.
+        </p>
+
+        <h3>3. Muscle Tissue</h3>
+        <p>
+            Muscle tissue is responsible for movement through
+            contraction and relaxation.
+        </p>
+
+        <h3>4. Nervous Tissue</h3>
+        <p>
+            Nervous tissue receives and transmits messages
+            throughout the body. It is found in the brain,
+            spinal cord and nerves.
+        </p>
+    </section>
+
+    <section>
+        <h2>IMAGE GALLERY</h2>
+
+        <img src="TISSUE PHOTO.jpg"
+             alt="Different types of epithelial tissues"
+             class="tissue-image">
+
+        <p>
+            This image illustrates different types of
+            epithelial tissues.
+        </p>
+
+        <a href="TISSUE PHOTO.jpg" target="_blank">
+            VIEW FULL IMAGE
+        </a>
+    </section>
+
+    <section>
+        <h2>CONTACT US</h2>
+
+        <form id="contactForm">
+
+            <label for="name">FULL NAME:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">EMAIL ADDRESS:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">YOUR MESSAGE:</label>
+            <textarea id="message" name="message"
+                      rows="5" required></textarea>
+
+            <button type="submit">SUBMIT</button>
+
+        </form>
+
+        <p id="formMessage" aria-live="polite"></p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Tissue Engineering Website</p>
+</footer>
+
+</body>
+</html>
